@@ -144,6 +144,3 @@ The testing process followed these steps:
 
 **Kushal Kandel**
 
-GitHub: https://github.com/kushal2061
-
-LinkedIn: https://linkedin.com/in/kushal-kandel
